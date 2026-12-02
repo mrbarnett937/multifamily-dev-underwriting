@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mfdev"
+version = "0.1.0"
+description = "Multifamily development underwriting toolkit: Python engine + live-formula Excel model (hypothetical sample deal)"
+requires-python = ">=3.9"
+dependencies = ["numpy-financial", "pandas", "openpyxl", "pyyaml"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["mfdev"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

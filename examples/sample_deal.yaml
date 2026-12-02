@@ -1,0 +1,47 @@
+# HYPOTHETICAL sample deal. Not a real project, not a Rosewood deal, not one of Don's deals.
+# Assumptions are illustrative 2026 Sun Belt garden-style figures chosen for the demo.
+deal_name: "Hypothetical Sun Belt Garden Multifamily (300 units)"
+
+# Program and budget
+units: 300
+land_cost: 6000000              # $20,000 / unit
+hard_cost_per_unit: 165000
+soft_cost_pct_of_hard: 0.15     # A&E, permits, impact fees, developer fee, legal, marketing
+contingency_pct_of_hard: 0.05
+upfront_soft_cost_share: 0.40   # share of soft costs spent at closing (month 0)
+
+# Schedule (months from land closing = month 0)
+construction_start_month: 1
+construction_months: 20
+first_delivery_month: 16
+units_delivered_per_month: 30
+
+# Revenue (month-0 dollars, trended by rent_growth)
+market_rent: 1650               # $ / unit / month
+other_income_per_unit: 85       # $ / unit / month
+rent_growth: 0.03               # annual
+leaseup_units_per_month: 22
+stabilized_occupancy: 0.94
+leaseup_concession_pct: 0.08    # % of rental revenue given up until stabilization
+
+# Operating expenses (incl. taxes, insurance, payroll, reserves)
+opex_per_unit_year: 6800
+expense_growth: 0.03            # annual
+
+# Construction loan
+loan_to_cost: 0.60              # equity funds first; loan funds the rest plus capitalized interest
+interest_rate: 0.070            # annual, interest-only
+loan_fee_pct: 0.01              # of initial loan sizing, paid at closing
+
+# Exit
+hold_months: 60
+exit_cap_rate: 0.0525           # applied to forward 12-month NOI
+selling_cost_pct: 0.015
+
+# JV waterfall (IRR hurdles, LP/GP split by tier)
+waterfall:
+  lp_share: 0.90                # LP share of equity; GP co-invests the rest
+  tiers:
+    - {hurdle_irr: 0.08, lp_split: 0.90}   # Tier 1: pro rata until LP earns an 8% IRR (pref)
+    - {hurdle_irr: 0.12, lp_split: 0.80}   # Tier 2: 80/20 until LP earns 12%
+    - {hurdle_irr: null, lp_split: 0.70}   # Tier 3: 70/30 thereafter
