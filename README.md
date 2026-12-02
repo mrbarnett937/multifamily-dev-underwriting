@@ -9,6 +9,18 @@ The tests hold the two together: Microsoft Excel recalculates the workbook, and 
 
 > **The sample deal is hypothetical.** It is a made-up 300-unit Sun Belt garden-style project with illustrative 2026 assumptions. It is not a Rosewood deal and not a real transaction.
 
+## Start here (no coding needed)
+
+**To open the Excel model:**
+1. Click **[Download the Excel model](https://github.com/mrbarnett937/multifamily-dev-underwriting/raw/main/output/mf_dev_model.xlsx)**. The file (`mf_dev_model.xlsx`) saves to your Downloads folder.
+2. Open it in Excel. If Excel shows a yellow "Protected View" bar, click **Enable Editing** so the formulas recalculate.
+3. Start on the **Returns** tab for the answer, then go to **Inputs**. The blue cells on Inputs are assumptions. Change any one (rent growth, exit cap, hard cost per unit) and every other tab reprices.
+4. The tabs in order: **Inputs → Budget → CashFlow** (monthly) **→ Waterfall** (LP/GP split) **→ Returns**, plus **Sensitivity** grids.
+
+**To try it without downloading:** the [interactive version on my portfolio](https://mrbarnett937.github.io/#model) runs in any browser. Drag the two sliders to change rent growth and exit cap.
+
+**To read the code:** the files above this page are the Python engine (`mfdev/`) and its tests (`tests/`). The sections below explain how it works and how it was checked. You don't need to run anything to review it.
+
 ## Sample deal at a glance
 
 | | |
